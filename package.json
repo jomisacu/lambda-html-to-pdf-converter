@@ -1,0 +1,15 @@
+{
+  "name": "html-to-pdf-lambda",
+  "version": "1.0.0",
+  "description": "Función Lambda para convertir HTML a PDF usando Chrome Headless.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@sparticuz/chromium": "^123.0.1",
+    "puppeteer-core": "^22.9.0"
+  }
+}
